@@ -1,0 +1,138 @@
+{
+  "document_structure": {
+    "title": "具身智能前沿动态报告",
+    "sections": [
+      {
+        "id": "overview",
+        "title": "本期概览",
+        "content": {
+          "total_papers": 0,
+          "total_repos": 0,
+          "key_highlights": [],
+          "generated_date": ""
+        }
+      },
+      {
+        "id": "papers",
+        "title": "前沿论文",
+        "subsections": [
+          {
+            "id": "top_papers",
+            "title": "重点推荐",
+            "content_type": "paper_list",
+            "items": []
+          },
+          {
+            "id": "other_papers",
+            "title": "其他值得关注",
+            "content_type": "paper_list",
+            "items": []
+          }
+        ]
+      },
+      {
+        "id": "github_repos",
+        "title": "热门开源项目",
+        "subsections": [
+          {
+            "id": "hot_repos",
+            "title": "本周热门",
+            "content_type": "repo_list",
+            "items": []
+          },
+          {
+            "id": "new_repos",
+            "title": "新晋项目",
+            "content_type": "repo_list",
+            "items": []
+          }
+        ]
+      },
+      {
+        "id": "industry_news",
+        "title": "行业动态",
+        "subsections": [
+          {
+            "id": "company_news",
+            "title": "公司动态",
+            "content_type": "news_list",
+            "items": []
+          },
+          {
+            "id": "research_labs",
+            "title": "研究进展",
+            "content_type": "news_list",
+            "items": []
+          }
+        ]
+      }
+    ]
+  },
+  "paper_item_template": {
+    "title": "",
+    "authors": [],
+    "institution": "",
+    "venue": "",
+    "publish_date": "",
+    "arxiv_id": "",
+    "arxiv_url": "",
+    "pdf_url": "",
+    "summary": {
+      "problem": "",
+      "method": "",
+      "innovation": [],
+      "results": "",
+      "limitations": "",
+      "applications": ""
+    },
+    "tags": [],
+    "recommendation_reason": ""
+  },
+  "repo_item_template": {
+    "name": "",
+    "full_name": "",
+    "description": "",
+    "stars": 0,
+    "forks": 0,
+    "language": "",
+    "last_updated": "",
+    "github_url": "",
+    "summary": {
+      "core_features": [],
+      "tech_stack": [],
+      "use_cases": [],
+      "highlights": [],
+      "usage_advice": ""
+    },
+    "tags": [],
+    "recommendation_reason": ""
+  },
+  "news_item_template": {
+    "title": "",
+    "source": "",
+    "publish_date": "",
+    "url": "",
+    "summary": "",
+    "importance": "high|medium|low",
+    "tags": []
+  },
+  "example_output": {
+    "title": "具身智能前沿动态-20250118",
+    "sections": [
+      {
+        "id": "overview",
+        "title": "本期概览",
+        "content": {
+          "total_papers": 15,
+          "total_repos": 8,
+          "key_highlights": [
+            "Stanford发布新的机器人基础模型OpenVLA",
+            "NVIDIA开源Isaac Lab仿真平台",
+            "Tesla Optimus展示新的灵巧操作能力"
+          ],
+          "generated_date": "2025-01-18"
+        }
+      }
+    ]
+  }
+}

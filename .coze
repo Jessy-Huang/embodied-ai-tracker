@@ -1,6 +1,6 @@
 [skill]
-name=""
-description=""
-skill_package=""
-project_name=""
-project_description=""
+  skill_package = "embodied-ai-tracker.skill"
+  name = "embodied-ai-tracker"
+  description = "自动追踪具身智能领域前沿动态，包括Arxiv论文、GitHub热门仓库及各大公司/实验室进展，整理生成飞书文档；当用户需要追踪具身智能领域最新研究、获取领域前沿动态或定期生成技术报告时使用"
+  project_name = "具身智能前沿技能"
+  project_description = "追踪具身智能前沿动态，生成飞书日报"
